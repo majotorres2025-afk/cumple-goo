@@ -1,0 +1,1088 @@
+@font-face {
+    font-family: "Pixel";
+    src: url("../fonts/PressStart2P-Regular.ttf");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    overflow-x: hidden;
+    font-family: "Pixel", monospace;
+    background: #6ec6ff;
+}
+
+button {
+    font-family: "Pixel", monospace;
+    cursor: pointer;
+}
+
+.pantalla {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.oculta {
+    display: none !important;
+}
+
+/* =====================================
+   PANTALLA 1: PORTADA
+===================================== */
+
+.portada {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    text-align: center;
+    background: linear-gradient(
+        to bottom,
+        #8ed8ff 0%,
+        #bdeeff 55%,
+        #ffe7a8 100%
+    );
+}
+
+.contenido {
+    position: relative;
+    z-index: 10;
+    width: min(90%, 600px);
+    padding: 40px 50px;
+    border: 3px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(6px);
+}
+
+h1 {
+    margin-bottom: 45px;
+    color: #fff8dd;
+    font-size: 40px;
+    line-height: 1.4;
+    text-shadow:
+        4px 4px 0 #50361b,
+        6px 6px 0 #2f1e0e;
+    animation: aparecer 1.2s ease;
+}
+
+#empezar {
+    padding: 20px 50px;
+    color: #4a2f16;
+    font-size: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: #f6c86f;
+    border: 4px solid #8a5a2b;
+    border-radius: 8px;
+    box-shadow: 0 6px 0 #8a5a2b;
+    transition: 0.2s;
+}
+
+#empezar:hover {
+    transform: translateY(3px);
+    box-shadow: 0 3px 0 #8a5a2b;
+}
+
+.sol {
+    position: absolute;
+    top: 70px;
+    right: 120px;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: #ffd75e;
+    box-shadow: 0 0 0 12px rgba(255, 215, 94, 0.2);
+}
+
+.nube {
+    position: absolute;
+    width: 130px;
+    height: 45px;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+.nube::before,
+.nube::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+.nube::before {
+    top: -20px;
+    left: 18px;
+    width: 50px;
+    height: 50px;
+}
+
+.nube::after {
+    top: -25px;
+    right: 18px;
+    width: 60px;
+    height: 60px;
+}
+
+.nube1 {
+    top: 90px;
+    left: 130px;
+}
+
+.nube2 {
+    top: 170px;
+    left: 330px;
+}
+
+.pasto {
+    position: absolute;
+    z-index: 1;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    background: linear-gradient(to bottom, #7fd35d, #4cae42);
+}
+
+.flores {
+    position: absolute;
+    z-index: 2;
+    bottom: 120px;
+    width: 140px;
+    height: 50px;
+}
+
+.flores1 {
+    left: 90px;
+}
+
+.flores2 {
+    right: 120px;
+}
+
+.flores::before {
+    content: "";
+    color: #ff79b0;
+    font-size: 28px;
+}
+
+.flores::after {
+    content: "";
+    margin-left: 10px;
+    color: #fff4a3;
+    font-size: 24px;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =====================================
+   PANTALLA 3: CARTA
+===================================== */
+
+#pantalla3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: #6b4426;
+}
+
+.carta {
+    width: 100%;
+    max-width: 650px;
+    min-height: 420px;
+    padding: 40px 35px;
+    color: #4a2f16;
+    background: #fff1c9;
+    border: 5px solid #8a5a2b;
+    border-radius: 10px;
+    box-shadow: 0 10px 0 #4c2e18;
+}
+
+.carta h2 {
+    margin-bottom: 30px;
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+.carta p {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    line-height: 1.8;
+    white-space: pre-line;
+}
+
+.boton-carta {
+    display: block;
+    margin: 35px auto 0;
+    padding: 16px 22px;
+    color: #fff8dd;
+    font-size: 14px;
+    background: #7a4b24;
+    border: 4px solid #4a2f16;
+    box-shadow: 0 6px 0 #4a2f16;
+    transition: 0.2s;
+}
+
+.boton-carta:hover {
+    transform: translateY(3px);
+    box-shadow: 0 3px 0 #4a2f16;
+}
+
+.oculto-boton {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.mostrar-boton {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    animation: aparecerBoton 0.7s ease;
+}
+
+@keyframes aparecerBoton {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================
+   PANTALLA 4: ÃLBUM
+===================================== */
+
+#pantalla4 {
+    padding: 30px 18px;
+    overflow-y: auto;
+    background: #d9b77f;
+}
+
+.album {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.album h2 {
+    margin-bottom: 30px;
+    color: #4a2f16;
+    font-size: 22px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.libro-album {
+    width: 100%;
+    padding: 28px;
+    background: #f7e6b5;
+    border: 6px solid #7a4b24;
+    border-radius: 8px;
+    box-shadow:
+        0 10px 0 #4a2f16,
+        inset 0 0 0 4px #d19b58;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.foto-recuerdo {
+    padding: 12px 12px 20px;
+    background: #fff8dd;
+    border: 4px solid #8a5a2b;
+    box-shadow: 0 7px 0 #5b391d;
+    transform: rotate(-1deg);
+}
+
+.foto-recuerdo:nth-child(even) {
+    transform: rotate(1deg);
+}
+
+.foto-album {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border: 4px solid #8a5a2b;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.foto-album:hover {
+    transform: scale(1.03);
+}
+
+.foto-recuerdo p {
+    margin-top: 15px;
+    color: #4a2f16;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.controles-album {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.boton-album,
+.boton-final {
+    padding: 14px 16px;
+    color: #fff8dd;
+    background: #7a4b24;
+    border: 4px solid #4a2f16;
+    box-shadow: 0 5px 0 #4a2f16;
+    font-size: 11px;
+}
+
+.boton-album {
+    min-width: 140px;
+}
+
+.boton-final {
+    display: block;
+    margin: 32px auto 4px;
+    padding: 15px 25px;
+    font-size: 12px;
+}
+
+.boton-album:hover:not(:disabled),
+.boton-final:hover {
+    transform: translateY(2px);
+    box-shadow: 0 3px 0 #4a2f16;
+}
+
+.boton-album:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#numeroPagina {
+    color: #4a2f16;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* =====================================
+   VISOR DEL ÃLBUM
+===================================== */
+
+.visor {
+    position: fixed;
+    z-index: 999;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.85);
+}
+
+.visor img {
+    max-width: 90%;
+    max-height: 85vh;
+    border: 6px solid #fff;
+}
+
+.cerrar-visor {
+    position: absolute;
+    top: 18px;
+    right: 22px;
+    padding: 0;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 48px;
+    line-height: 1;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+}
+
+.oculto {
+    display: none !important;
+}
+
+/* =====================================
+   PANTALLA 5: ATARDECER
+===================================== */
+
+#pantalla5 {
+    overflow: hidden;
+}
+
+.atardecer {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(
+        to bottom,
+        #704f91 0%,
+        #c56f83 35%,
+        #f0a05f 68%,
+        #f7ca73 100%
+    );
+}
+
+.sol-final {
+    position: absolute;
+    left: 50%;
+    bottom: 31%;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    transform: translateX(-50%);
+    background: #ffe28a;
+    box-shadow: 0 0 35px #ffd47a;
+}
+
+.montana {
+    position: absolute;
+    bottom: 25%;
+    width: 0;
+    height: 0;
+    border-left: 260px solid transparent;
+    border-right: 260px solid transparent;
+    border-bottom: 240px solid #6d5677;
+}
+
+.montana-1 {
+    left: -130px;
+}
+
+.montana-2 {
+    right: -160px;
+    border-bottom-color: #594968;
+}
+
+.suelo-final {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 31%;
+    background: #334c3a;
+    border-top: 10px solid #456348;
+}
+
+.personajes-sentados {
+    position: absolute;
+    z-index: 4;
+    left: 50%;
+    bottom: 1%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    transform: translateX(-50%);
+    pointer-events: none;
+    animation: aparecerPersonajes 1.2s ease;
+}
+
+.sprite-final-pareja {
+    display: block;
+    width: 330px;
+    max-width: 78vw;
+    height: auto;
+    object-fit: contain;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    transform: translateY(18px);
+}
+
+.mensaje-final {
+    position: absolute;
+    z-index: 5;
+    top: 5%;
+    left: 50%;
+    width: calc(100% - 35px);
+    max-width: 700px;
+    padding: 20px;
+    color: #fff6d3;
+    text-align: center;
+    background: rgba(54, 39, 47, 0.75);
+    border: 4px solid #f4ca77;
+    transform: translateX(-50%);
+    animation: aparecerMensajeFinal 1.5s ease;
+}
+
+.mensaje-final p {
+    margin: 7px 0;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+@keyframes aparecerPersonajes {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes aparecerMensajeFinal {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+
+
+
+/* =====================================
+   PANTALLA 2: CAMINATA Y BESO
+   SECCIÓN LIMPIA, SIN REGLAS DUPLICADAS
+===================================== */
+
+#pantalla2 {
+    overflow: hidden;
+}
+
+.escena2 {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(
+        to bottom,
+        #7ed6ff 0%,
+        #b8ecff 60%,
+        #79c957 60%,
+        #4da844 100%
+    );
+}
+
+.camino {
+    position: absolute;
+    z-index: 2;
+    left: 0;
+    bottom: 55px;
+    width: 100%;
+    height: 190px;
+    background: #c79b63;
+    border-top: 8px solid #d9b47a;
+    border-bottom: 8px solid #9c7042;
+}
+
+.escena2::after {
+    content: "";
+    position: absolute;
+    z-index: 3;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 55px;
+    background: #4da844;
+}
+
+.personaje {
+    position: absolute;
+    z-index: 5;
+    bottom: 60px;
+    width: 230px;
+    height: 290px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    overflow: visible;
+    transition: left 0.7s ease;
+}
+
+#yo {
+    left: -170px;
+}
+
+#regina {
+    left: calc(100% - 70px);
+}
+
+#imagenYo,
+#imagenRegina {
+    display: block;
+    width: 220px;
+    height: 275px;
+    object-fit: contain;
+    object-position: center bottom;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    transform-origin: bottom center;
+}
+
+/* Tú solo un poco más grande durante la caminata. */
+#imagenYo {
+    transform: scale(2.18);
+}
+
+#imagenRegina {
+    transform: scale(1.18);
+}
+
+#yo.caminando {
+    animation: caminarYo 3s linear forwards;
+}
+
+#regina.caminando {
+    animation: caminarRegina 3s linear forwards;
+}
+
+@keyframes caminarYo {
+    from {
+        left: -170px;
+    }
+
+    to {
+        left: calc(50% - 225px);
+    }
+}
+
+@keyframes caminarRegina {
+    from {
+        left: calc(100% - 70px);
+    }
+
+    to {
+        left: calc(50% - 5px);
+    }
+}
+
+#yo.en-centro {
+    left: calc(50% - 225px);
+}
+
+#regina.en-centro {
+    left: calc(50% - 5px);
+}
+
+/*
+Los contenedores se acercan durante el beso.
+Los dos kiss.png se agrandan para conservar una altura visual
+parecida a la caminata, sin usar las escalas extremas anteriores.
+*/
+#yo.beso {
+    left: calc(50% - 175px);
+}
+
+#regina.beso {
+    left: calc(50% - 65px);
+}
+
+#imagenYo.sprite-beso-yo {
+    width: 220px;
+    height: 275px;
+    transform: translateX(26px) scale(1.72);
+}
+
+#imagenRegina.sprite-beso-regina {
+    width: 220px;
+    height: 275px;
+    transform: translateX(-26px) scale(1.68);
+}
+
+.corazones {
+    position: absolute;
+    z-index: 10;
+    left: 50%;
+    bottom: 310px;
+    width: 190px;
+    height: 180px;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.corazones span {
+    position: absolute;
+    display: none;
+    color: #e84d67;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    text-shadow:
+        2px 0 #8e293c,
+        -2px 0 #8e293c,
+        0 2px #8e293c,
+        0 -2px #8e293c;
+}
+
+.corazones.activos span {
+    display: block;
+    animation: subirCorazon 1.8s ease-out forwards;
+}
+
+.corazones span:nth-child(1) {
+    left: 80px;
+    bottom: 0;
+}
+
+.corazones span:nth-child(2) {
+    left: 28px;
+    bottom: 20px;
+    animation-delay: 0.15s;
+}
+
+.corazones span:nth-child(3) {
+    right: 20px;
+    bottom: 30px;
+    animation-delay: 0.3s;
+}
+
+.corazones span:nth-child(4) {
+    left: 58px;
+    bottom: 58px;
+    font-size: 22px;
+    animation-delay: 0.45s;
+}
+
+.corazones span:nth-child(5) {
+    right: 55px;
+    bottom: 72px;
+    font-size: 24px;
+    animation-delay: 0.6s;
+}
+
+@keyframes subirCorazon {
+    0% {
+        opacity: 0;
+        transform: translateY(20px) scale(0.5);
+    }
+
+    25% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-100px) scale(1.3);
+    }
+}
+
+.desvanecer {
+    animation: desvanecerPantalla 0.7s ease forwards;
+}
+
+@keyframes desvanecerPantalla {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+/* Flores pixeladas, sin símbolos dañados. */
+.flores {
+    position: absolute;
+    z-index: 3;
+    bottom: 108px;
+    width: 100px;
+    height: 65px;
+}
+
+.flores1 {
+    left: 70px;
+}
+
+.flores2 {
+    right: 70px;
+}
+
+.flores::before {
+    content: "";
+    position: absolute;
+    z-index: 2;
+    left: 8px;
+    bottom: 28px;
+    width: 9px;
+    height: 9px;
+    background: #ffd75e;
+    box-shadow:
+        -8px 0 #ff79b0,
+        8px 0 #ff79b0,
+        0 -8px #ff79b0,
+        0 8px #ff79b0,
+        32px 8px #ffd75e,
+        24px 8px #fff4a3,
+        40px 8px #fff4a3,
+        32px 0 #fff4a3,
+        32px 16px #fff4a3,
+        65px -2px #ffd75e,
+        57px -2px #ff79b0,
+        73px -2px #ff79b0,
+        65px -10px #ff79b0,
+        65px 6px #ff79b0;
+}
+
+.flores::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    left: 12px;
+    bottom: 5px;
+    width: 4px;
+    height: 27px;
+    background: #3c963d;
+    box-shadow:
+        32px 8px #3c963d,
+        65px -2px #3c963d;
+}
+
+/* =====================================
+   AJUSTES PARA TELÉFONOS
+===================================== */
+
+@media (max-width: 600px) {
+    .contenido {
+        width: calc(100% - 32px);
+        padding: 30px 18px;
+        border-radius: 16px;
+    }
+
+    h1 {
+        margin-bottom: 30px;
+        font-size: 28px;
+    }
+
+    #empezar {
+        padding: 16px 24px;
+        font-size: 14px;
+    }
+
+    .sol {
+        top: 40px;
+        right: 25px;
+        width: 72px;
+        height: 72px;
+    }
+
+    .nube {
+        width: 90px;
+        height: 30px;
+    }
+
+    .nube::before {
+        top: -15px;
+        width: 36px;
+        height: 36px;
+    }
+
+    .nube::after {
+        top: -18px;
+        width: 42px;
+        height: 42px;
+    }
+
+    .nube1 {
+        top: 70px;
+        left: 25px;
+    }
+
+    .nube2 {
+        top: 150px;
+        left: 42%;
+    }
+
+    .flores {
+        bottom: 98px;
+        transform: scale(0.8);
+        transform-origin: bottom center;
+    }
+
+    .flores1 {
+        left: 18px;
+    }
+
+    .flores2 {
+        right: 18px;
+    }
+
+    .personaje {
+        bottom: 58px;
+        width: 190px;
+        height: 255px;
+    }
+
+    #imagenYo,
+    #imagenRegina {
+        width: 185px;
+        height: 240px;
+    }
+
+    #imagenYo {
+        transform: scale(2.18);
+    }
+
+    #imagenRegina {
+        transform: scale(1.18);
+    }
+
+    #yo {
+        left: -145px;
+    }
+
+    #regina {
+        left: calc(100% - 45px);
+    }
+
+    @keyframes caminarYo {
+        from {
+            left: -145px;
+        }
+
+        to {
+            left: calc(50% - 190px);
+        }
+    }
+
+    @keyframes caminarRegina {
+        from {
+            left: calc(100% - 45px);
+        }
+
+        to {
+            left: calc(50% - 2px);
+        }
+    }
+
+    #yo.en-centro {
+        left: calc(50% - 190px);
+    }
+
+    #regina.en-centro {
+        left: calc(50% - 2px);
+    }
+
+    #yo.beso {
+        left: calc(50% - 150px);
+    }
+
+    #regina.beso {
+        left: calc(50% - 48px);
+    }
+
+    #imagenYo.sprite-beso-yo {
+        width: 185px;
+        height: 240px;
+        transform: translateX(22px) scale(1.75);
+    }
+
+    #imagenRegina.sprite-beso-regina {
+        width: 185px;
+        height: 240px;
+        transform: translateX(-22px) scale(1.70);
+    }
+
+    .corazones {
+        bottom: 275px;
+    }
+
+    #pantalla3 {
+        padding: 18px;
+    }
+
+    .carta {
+        min-height: 70vh;
+        padding: 30px 22px;
+        border-width: 4px;
+    }
+
+    .carta h2 {
+        margin-bottom: 24px;
+        font-size: 17px;
+    }
+
+    .carta p {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+    .album h2 {
+        font-size: 18px;
+    }
+
+    .libro-album {
+        padding: 18px 14px;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .foto-recuerdo {
+        max-width: 420px;
+        margin: 0 auto;
+    }
+
+    .controles-album {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .boton-album {
+        min-width: 120px;
+        padding: 13px 10px;
+        font-size: 9px;
+    }
+
+    #numeroPagina {
+        order: -1;
+        width: 100%;
+        font-size: 10px;
+    }
+
+    .mensaje-final {
+        top: 3%;
+        padding: 15px 12px;
+    }
+
+    .mensaje-final p {
+        font-size: 11px;
+    }
+
+    .sprite-final-pareja {
+        width: 300px;
+        max-width: 88vw;
+        transform: translateY(20px);
+    }
+}

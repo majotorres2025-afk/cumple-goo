@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Para Goo ❤️</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+</head>
+
+<body>
+
+    <!-- =========================
+         PANTALLA 1: PORTADA
+    ========================== -->
+
+    <section
+        id="pantalla1"
+        class="pantalla portada"
+    >
+
+        <div class="sol"></div>
+
+        <div class="nube nube1"></div>
+        <div class="nube nube2"></div>
+
+        <div class="flores flores1"></div>
+        <div class="flores flores2"></div>
+
+        <div class="pasto"></div>
+
+        <div class="contenido">
+
+            <h1>Hola, Goo</h1>
+
+            <button
+                id="empezar"
+                type="button"
+            >
+                Empezar
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         PANTALLA 2: CAMINATA
+         Y BESO
+    ========================== -->
+
+    <section
+        id="pantalla2"
+        class="pantalla oculta"
+    >
+
+        <div class="escena2">
+
+            <div class="camino"></div>
+
+            <div
+                id="yo"
+                class="personaje"
+            >
+
+                <img
+                    id="imagenYo"
+                    src="sprites/yo/idle.png"
+                    alt="Mi personaje"
+                >
+
+            </div>
+
+            <div
+                id="regina"
+                class="personaje"
+            >
+
+                <img
+                    id="imagenRegina"
+                    src="sprites/regina/idle.png"
+                    alt="Personaje de Regina"
+                >
+
+            </div>
+
+            <div
+                id="corazones"
+                class="corazones"
+                aria-hidden="true"
+            >
+
+                <span>♥</span>
+                <span>♥</span>
+                <span>♥</span>
+                <span>♥</span>
+                <span>♥</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         PANTALLA 3: CARTA
+    ========================== -->
+
+    <section
+        id="pantalla3"
+        class="pantalla oculta"
+    >
+
+        <div class="carta">
+
+            <h2>Para ti, Goo</h2>
+
+            <p id="textoCarta"></p>
+
+            <button
+                id="verRecuerdos"
+                class="boton-carta oculto-boton"
+                type="button"
+            >
+                Ver nuestros recuerdos
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         PANTALLA 4: ÁLBUM
+    ========================== -->
+
+    <section
+        id="pantalla4"
+        class="pantalla oculta"
+    >
+
+        <div class="album">
+
+            <h2>Nuestros recuerdos</h2>
+
+            <div class="libro-album">
+
+                <div
+                    id="galeria"
+                    class="galeria"
+                ></div>
+
+                <div class="controles-album">
+
+                    <button
+                        id="paginaAnterior"
+                        class="boton-album"
+                        type="button"
+                    >
+                        ← Anterior
+                    </button>
+
+                    <span id="numeroPagina">
+                        Página 1
+                    </span>
+
+                    <button
+                        id="paginaSiguiente"
+                        class="boton-album"
+                        type="button"
+                    >
+                        Siguiente →
+                    </button>
+
+                </div>
+
+                <button
+                    id="verFinal"
+                    class="boton-final oculto-boton"
+                    type="button"
+                >
+                    Continuar
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         PANTALLA 5: ATARDECER
+    ========================== -->
+
+    <section
+        id="pantalla5"
+        class="pantalla oculta"
+    >
+
+        <div class="atardecer">
+
+            <div class="sol-final"></div>
+
+            <div class="montana montana-1"></div>
+            <div class="montana montana-2"></div>
+
+            <div class="suelo-final"></div>
+
+            <div class="personajes-sentados">
+
+                <img
+                    src="sprites/yo/sitting.png"
+                    alt="Nosotras sentadas viendo el atardecer"
+                    class="sprite-final-pareja"
+                >
+
+            </div>
+
+            <div class="mensaje-final">
+
+                <p>
+                    Gracias por dejarme formar parte de tu vida.
+                </p>
+
+                <p>
+                    Feliz cumpleaños, Goo.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         VISOR DE FOTOS
+    ========================== -->
+
+    <div
+        id="visor"
+        class="visor oculto"
+    >
+
+        <button
+            id="cerrarVisor"
+            class="cerrar-visor"
+            type="button"
+            aria-label="Cerrar imagen"
+        >
+            ×
+        </button>
+
+        <img
+            id="imagenGrande"
+            src=""
+            alt="Foto ampliada"
+        >
+
+    </div>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
